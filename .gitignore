@@ -1,0 +1,19 @@
+# Maven build output
+/target/
+
+# Eclipse / IntelliJ / VS Code project files
+/.classpath
+/.project
+/.settings/
+/.idea/
+*.iml
+
+# Ignore Eclipse and IntelliJ output
+/out/
+
+# Local config
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
